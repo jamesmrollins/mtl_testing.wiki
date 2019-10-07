@@ -1,0 +1,1 @@
+We are in a bind with MTL.  We must keep in the public domain as much as possible! That way scientists throughout the community can visit and share their insights.
